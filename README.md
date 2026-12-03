@@ -9,6 +9,6 @@
 
 ### Selected projects
 
-- [Address Browser](https://github.com/Weisjan/Address-browser) — **Only remember part of a street name?** Find matching streets or browse Poland’s address hierarchy from region to house number.
-- [Przesiadka+](https://github.com/Weisjan/Przesiadka-) — **Will you still catch your connection if your train is five minutes late?** Test the delay against Gdańsk timetables and estimated walking times.
-- [Reddit Music Community Analysis](https://github.com/Weisjan/Reddit-Music-Community-Analysis) — **Do metal and pop fans talk about music the same way?** Explore topics, sentiment and reply networks across 2.49 million comments from four music communities.
+- [Address Browser](https://github.com/Weisjan/Address-browser) — **Only remember part of a street name?**
+- [Przesiadka+](https://github.com/Weisjan/Przesiadka-) — **Will you still catch your connection if your train is five minutes late?**
+- [Reddit Music Community Analysis](https://github.com/Weisjan/Reddit-Music-Community-Analysis) — **Do metal and pop fans talk about music the same way?**
