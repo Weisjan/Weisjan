@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="GitHub profile banner with an abstract ASCII ring in a terminal window">
+</picture>
+
 ## Hi there 👋
 
 <!--

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610"
+     role="img" aria-label="GitHub profile banner with an abstract ASCII ring in a terminal window">
+  <title>GitHub profile</title>
+  <desc>A terminal window with an abstract ring drawn in ASCII beside the profile title.</desc>
+  <defs>
+    <linearGradient id="frame" x2="1" y2="1"><stop offset="0" stop-color="#fdfaff"/><stop offset="0.5" stop-color="#ecf0ff"/><stop offset="1" stop-color="#e4f4f9"/></linearGradient>
+    <linearGradient id="rim" x2="1" y2="1"><stop offset="0" stop-color="#c5b2e8"/><stop offset="0.5" stop-color="#b5c5e1"/><stop offset="1" stop-color="#9dc9d3"/></linearGradient>
+    <linearGradient id="map" x2="0" y2="1"><stop offset="0" stop-color="#f0eeff"/><stop offset="1" stop-color="#e9f4fc"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".20"/>
+    </linearGradient>
+    <linearGradient id="headline" x2="1" y2=".7"><stop offset="0" stop-color="#534395"/><stop offset="0.5" stop-color="#2d528a"/><stop offset="1" stop-color="#146772"/></linearGradient>
+    <linearGradient id="ascii-ink" x1="0" y1=".24" x2="1" y2=".82"><stop offset="0" stop-color="#6248a8"/><stop offset="0.5" stop-color="#3158a2"/><stop offset="1" stop-color="#126e72"/></linearGradient>
+    <linearGradient id="scan">
+      <stop stop-color="#3e81ae" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#3e81ae"/>
+      <stop offset="1" stop-color="#3e81ae" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="violet">
+      <stop stop-color="#b59aeb" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#b59aeb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#a4b9ee" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#a4b9ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mint">
+      <stop stop-color="#9bddd5" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#9bddd5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="well">
+      <stop stop-color="#f4f8ff" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#f4f8ff" stop-opacity=".06"/>
+    </radialGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#4669a0" stroke-opacity=".17"/>
+    </pattern>
+    <clipPath id="frame-clip"><rect x="1" y="1" width="1178" height="608" rx="24"/></clipPath>
+    <clipPath id="map-clip"><rect x="58" y="166" width="378" height="384" rx="9"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .panel-label { font-size: 15px; font-weight: 700; letter-spacing: 2px; }
+    .ascii { font-size: 7.6px; white-space: pre; }
+    .title { font-size: 112px; font-weight: 700; letter-spacing: -5px; }
+    @media (prefers-reduced-motion: reduce) {
+      .scan { display: none; }
+      .intro { opacity: 1 !important; }
+    }
+  </style>
+
+  <g clip-path="url(#frame-clip)">
+    <rect x="1" y="1" width="1178" height="608" fill="url(#frame)"/>
+    <ellipse cx="204" cy="48" rx="570" ry="344" fill="url(#violet)"/>
+    <ellipse cx="1020" cy="526" rx="510" ry="356" fill="url(#mint)"/>
+    <rect x="24" y="32" width="1132" height="560" rx="17" fill="#748bb4" opacity=".18"/>
+    <rect x="24" y="24" width="1132" height="562" rx="17" fill="#ffffff" fill-opacity=".72" stroke="#bac7df"/>
+  </g>
+  <rect x="1" y="1" width="1178" height="608" rx="24" fill="none" stroke="url(#rim)" stroke-width="2"/>
+
+  <path d="M41 25h1098a16 16 0 0 1 16 16v43H25V41a16 16 0 0 1 16-16Z" fill="#fbfaff" fill-opacity=".80"/>
+  <path d="M25 84h1130" stroke="#bac7df"/>
+  <g aria-hidden="true">
+    <circle cx="49" cy="54" r="5" fill="#cc5669"/>
+    <circle cx="66" cy="54" r="5" fill="#a46b20"/>
+    <circle cx="83" cy="54" r="5" fill="#278262"/>
+  </g>
+  <text x="590" y="60" text-anchor="middle" fill="#485876" font-size="17">developer@profile:~</text>
+
+  <rect x="42" y="102" width="410" height="466" rx="13" fill="url(#map)" stroke="#bac7df"/>
+  <rect x="468" y="102" width="670" height="466" rx="13" fill="url(#glass)" stroke="#bac7df"/>
+  <path d="M60 103h374m52 0h634" stroke="url(#rim)" stroke-opacity=".66"/>
+
+  <text x="64" y="141" fill="#485876" class="panel-label">VISUAL.MAP</text>
+  <g clip-path="url(#map-clip)" aria-hidden="true">
+    <rect x="58" y="166" width="378" height="384" fill="url(#well)"/>
+    <ellipse cx="245" cy="349" rx="207" ry="167" fill="url(#blue)" opacity=".16"/>
+    <rect x="58" y="166" width="378" height="384" fill="url(#grid)"/>
+    <path d="M247 178v358M70 357h354" fill="none" stroke="#b9c9de" opacity=".58" stroke-dasharray="2 6"/>
+    <g class="intro">
+      <animate attributeName="opacity" values=".76;.76;1" keyTimes="0;.19;1" dur="1.08s" fill="freeze"/>
+      <text class="ascii" fill="url(#ascii-ink)" xml:space="preserve"><tspan
+        x="163.2" y="232" textLength="81.7" lengthAdjust="spacingAndGlyphs">#%%%%%%%%%%######**</tspan><tspan
+        x="150.3" y="237" textLength="111.8" lengthAdjust="spacingAndGlyphs">%%%%%%%%%%%%%%%%%%######**</tspan><tspan
+        x="137.4" y="242" textLength="141.9" lengthAdjust="spacingAndGlyphs">%%%%@@@@@@@@@%%%%%%%%%%%%####****</tspan><tspan
+        x="128.8" y="247" textLength="159.1" lengthAdjust="spacingAndGlyphs">%%%@@@@@@@@@@@@@@%%%%%%%%%%%%#####***</tspan><tspan
+        x="124.5" y="252" textLength="176.3" lengthAdjust="spacingAndGlyphs">%%@@@@@@@@@@@@@@@@%%%%%%%%%%%%%%####****+</tspan><tspan
+        x="115.8" y="257" textLength="193.5" lengthAdjust="spacingAndGlyphs">%%@@@@@@@@@@@@@%%%%%%%%%%%%%%%%%%%%#####****+</tspan><tspan
+        x="111.6" y="262" textLength="206.4" lengthAdjust="spacingAndGlyphs">%%%%@%@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%######****++</tspan><tspan
+        x="107.3" y="267" textLength="219.3" lengthAdjust="spacingAndGlyphs">%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#######****+++</tspan><tspan
+        x="103.0" y="272" textLength="232.2" lengthAdjust="spacingAndGlyphs">%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#########****+++:</tspan><tspan
+        x="103.0" y="277" textLength="236.5" lengthAdjust="spacingAndGlyphs">%%%%%%%%%%%%%%%%%%%%%%%%%#%%%%%%%%#############****+++:</tspan><tspan
+        x="98.7" y="282" textLength="249.4" lengthAdjust="spacingAndGlyphs">%%%%%%%%%#######################################*****+++::</tspan><tspan
+        x="94.3" y="287" textLength="258.0" lengthAdjust="spacingAndGlyphs">%%%%%%%##########################################******+++::</tspan><tspan
+        x="94.3" y="292" textLength="262.3" lengthAdjust="spacingAndGlyphs">%%%%%#######********************#################******++++::</tspan><tspan
+        x="94.3" y="297" textLength="266.6" lengthAdjust="spacingAndGlyphs">%%%######******++++++++++++***********##########********+++:::</tspan><tspan
+        x="90.1" y="302" textLength="275.2" lengthAdjust="spacingAndGlyphs">%######******+++++:::::::::+++++++***********#***********++++:::</tspan><tspan
+        x="90.1" y="307" textLength="283.8" lengthAdjust="spacingAndGlyphs">######****++++:::::········::::::+++++*******************++++:::·:</tspan><tspan
+        x="90.1" y="312" textLength="283.8" lengthAdjust="spacingAndGlyphs">####****++++:::········:::::····::::+++++****************+++++:::·</tspan><tspan
+        x="90.1" y="317" textLength="288.1" lengthAdjust="spacingAndGlyphs">###****+++:::·······:            :··:::+++++*************+++++:::··</tspan><tspan
+        x="90.1" y="322" textLength="292.4" lengthAdjust="spacingAndGlyphs">##****+++:::······:                  ·::::+++++*********++++++::::··</tspan><tspan
+        x="90.1" y="327" textLength="296.7" lengthAdjust="spacingAndGlyphs">#****+++:::·······:                    :·::+++++++*****+++++++::::···</tspan><tspan
+        x="90.1" y="332" textLength="301.0" lengthAdjust="spacingAndGlyphs">#***+++:::·········:                      :::+++++++++++++++++::::···:</tspan><tspan
+        x="90.1" y="337" textLength="301.0" lengthAdjust="spacingAndGlyphs">****+++::···········                        :::+++++++++++++++::::····</tspan><tspan
+        x="90.1" y="342" textLength="305.3" lengthAdjust="spacingAndGlyphs">***+++::::···········                        ::::+++++++++++++::::····:</tspan><tspan
+        x="90.1" y="347" textLength="305.3" lengthAdjust="spacingAndGlyphs">***+++:::·············                         :::++++++++++++::::·····</tspan><tspan
+        x="94.3" y="352" textLength="305.3" lengthAdjust="spacingAndGlyphs">**+++::::············:                         :::++++++++++:::::·····:</tspan><tspan
+        x="94.3" y="357" textLength="305.3" lengthAdjust="spacingAndGlyphs">**+++:::··············:                         :::++++++++::::::······</tspan><tspan
+        x="94.3" y="362" textLength="305.3" lengthAdjust="spacingAndGlyphs">*++++:::···············:                         :::++++++:::::::······</tspan><tspan
+        x="98.7" y="367" textLength="305.3" lengthAdjust="spacingAndGlyphs">++++:::::···········::::                         +::+++++:::::::······:</tspan><tspan
+        x="98.7" y="372" textLength="305.3" lengthAdjust="spacingAndGlyphs">+++++::::··········:::::::                        ++++++::::::::·······</tspan><tspan
+        x="103.0" y="377" textLength="301.0" lengthAdjust="spacingAndGlyphs">++++:::::::·····::::::+++++                       ++++::::::::········</tspan><tspan
+        x="103.0" y="382" textLength="301.0" lengthAdjust="spacingAndGlyphs">+++++:::::::::::::::++++++++                      +++++:::::::········</tspan><tspan
+        x="107.3" y="387" textLength="296.7" lengthAdjust="spacingAndGlyphs">++++::::::::::::::+++++++**++                     ++++:::::::········</tspan><tspan
+        x="111.6" y="392" textLength="292.4" lengthAdjust="spacingAndGlyphs">+++++::::::::::++++++**********                  *++++:::::·········</tspan><tspan
+        x="115.8" y="397" textLength="288.1" lengthAdjust="spacingAndGlyphs">++++:::::::+++++++********####****            %#*++++:::::·········</tspan><tspan
+        x="120.2" y="402" textLength="283.8" lengthAdjust="spacingAndGlyphs">+++++++++++++++++*****###################%%%%%#**+++:::::·········</tspan><tspan
+        x="120.2" y="407" textLength="283.8" lengthAdjust="spacingAndGlyphs">+:+++++++++++++******#######%%%%%%%%%%%%%%%%%%##*++++::::·········</tspan><tspan
+        x="124.5" y="412" textLength="279.5" lengthAdjust="spacingAndGlyphs">+::++++++++++******######%%%%%%%%%%%%%@@@@%%%##**+++:::·········:</tspan><tspan
+        x="133.1" y="417" textLength="266.6" lengthAdjust="spacingAndGlyphs">:::++++++++******######%%%%%%%%%@@@@@@@%%%%##**+++:::·········</tspan><tspan
+        x="137.4" y="422" textLength="262.3" lengthAdjust="spacingAndGlyphs">:::+++++++******#####%%%%%%%%@@@@@@@@%%%%%##**+++:::·········</tspan><tspan
+        x="141.7" y="427" textLength="258.0" lengthAdjust="spacingAndGlyphs">:::++++++*****######%%%%%%%%@@@@@@@%%%%%###**+++:::········:</tspan><tspan
+        x="145.9" y="432" textLength="249.4" lengthAdjust="spacingAndGlyphs">::::+++++*****######%%%%%%%%%%%%%%%%%%%###**+++:::········</tspan><tspan
+        x="154.6" y="437" textLength="236.5" lengthAdjust="spacingAndGlyphs">:::+++++*****#####%%%%%%%%%%%%%%%%%%###***++:::········</tspan><tspan
+        x="158.9" y="442" textLength="232.2" lengthAdjust="spacingAndGlyphs">::::++++*****######%%%%%%%%%%%%%%####***+++:::·······:</tspan><tspan
+        x="167.4" y="447" textLength="219.3" lengthAdjust="spacingAndGlyphs">::::++++*****######%%%%%%%%%%%#####**+++:::········</tspan><tspan
+        x="176.1" y="452" textLength="206.4" lengthAdjust="spacingAndGlyphs">::::++++*****##################***++++::·······:</tspan><tspan
+        x="184.7" y="457" textLength="193.5" lengthAdjust="spacingAndGlyphs">·:::++++******#############****+++:::·······:</tspan><tspan
+        x="193.3" y="462" textLength="176.3" lengthAdjust="spacingAndGlyphs">·::::++++******************++++:::·······</tspan><tspan
+        x="201.8" y="467" textLength="163.4" lengthAdjust="spacingAndGlyphs">:·::::++++++*********++++++:::·······:</tspan><tspan
+        x="219.1" y="472" textLength="137.6" lengthAdjust="spacingAndGlyphs">··:::::++++++++++++:::::·······:</tspan><tspan
+        x="231.9" y="477" textLength="111.8" lengthAdjust="spacingAndGlyphs">····:::::::::::::·········</tspan><tspan
+        x="249.2" y="482" textLength="81.7" lengthAdjust="spacingAndGlyphs">:·················:</tspan></text>
+    </g>
+    <g class="scan" opacity="0">
+      <animate attributeName="opacity" values="0;0;.32;.32;0;0" keyTimes="0;.10;.24;.68;.79;1" dur="15s" repeatCount="indefinite"/>
+      <rect x="58" y="174" width="378" height="1" fill="url(#scan)"/>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 368;0 368" keyTimes="0;.80;1" dur="15s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <rect x="58" y="166" width="378" height="384" rx="9" fill="none" stroke="#b9c9de"/>
+  <path d="M68 192v-16h16m326 0h16v16M68 524v16h16m326 0h16v-16"
+        fill="none" stroke="#245973" stroke-opacity=".68" aria-hidden="true"/>
+
+  <text x="516" y="167" fill="#485876" class="panel-label">SYSTEM.INFO</text>
+  <g class="intro">
+    <animate attributeName="opacity" values=".82;.82;1" keyTimes="0;.47;1" dur="1.35s" fill="freeze"/>
+    <text x="509" y="289" class="title" fill="#18233e">GitHub</text>
+  </g>
+  <g class="intro">
+    <animate attributeName="opacity" values=".82;.82;1" keyTimes="0;.60;1" dur="1.60s" fill="freeze"/>
+    <text x="509" y="405" class="title" fill="url(#headline)">profile</text>
+  </g>
+  <path d="M516 465h574" stroke="#b9c9de"/>
+  <g class="intro">
+    <animate attributeName="opacity" values=".76;.76;1" keyTimes="0;.70;1" dur="1.8s" fill="freeze"/>
+    <text x="516" y="516" font-size="23" fill="#485876"><tspan fill="#245973">~ $</tspan> cat README.md</text>
+  </g>
+</svg>
