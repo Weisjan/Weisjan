@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610"
-     role="img" aria-label="GitHub profile banner with a blue-and-red ASCII bust in a terminal window">
-  <title>GitHub profile</title>
-  <desc>A terminal window with a blue-and-red bust drawn in ASCII beside the profile title.</desc>
+     role="img" aria-label="Jan Weis, Software Engineer in Gdańsk, Poland. Python, backend, data analysis, frontend, cloud, testing and AI coding. LinkedIn: linkedin.com/in/jan-weis01. Email: janfranciszekweis@gmail.com.">
+  <title>Jan Weis · Software Engineer</title>
+  <desc>A monochrome ASCII portrait beside Jan Weis, Software Engineer in Gdańsk, Poland. Programming: Python and C++. Backend: FastAPI, REST APIs and SOAP APIs. Data and analysis: SQL, PostgreSQL, pandas and Jupyter. Frontend: TypeScript, React and Angular. Tools and testing: Git, Docker and pytest. Cloud: Azure Functions and Azure Table Storage. AI coding tools: Codex CLI and Claude Code. Contact: linkedin.com/in/jan-weis01 and janfranciszekweis@gmail.com. English C1 and native Polish. Hobbies: guitar and chess.</desc>
   <defs>
-    <linearGradient id="frame" x2="1" y2="1"><stop offset="0" stop-color="#fdfaff"/><stop offset="0.5" stop-color="#ecf0ff"/><stop offset="1" stop-color="#e4f4f9"/></linearGradient>
-    <linearGradient id="rim" x2="1" y2="1"><stop offset="0" stop-color="#c5b2e8"/><stop offset="0.5" stop-color="#b5c5e1"/><stop offset="1" stop-color="#9dc9d3"/></linearGradient>
-    <linearGradient id="map" x2="0" y2="1"><stop offset="0" stop-color="#f0eeff"/><stop offset="1" stop-color="#e9f4fc"/></linearGradient>
+    <linearGradient id="frame" x2="1" y2="1"><stop offset="0" stop-color="#fbfbfb"/><stop offset="0.5" stop-color="#f0f0f0"/><stop offset="1" stop-color="#f1f1f1"/></linearGradient>
+    <linearGradient id="rim" x2="1" y2="1"><stop offset="0" stop-color="#bababa"/><stop offset="0.5" stop-color="#c4c4c4"/><stop offset="1" stop-color="#c0c0c0"/></linearGradient>
+    <linearGradient id="map" x2="0" y2="1"><stop offset="0" stop-color="#f0f0f0"/><stop offset="1" stop-color="#f2f2f2"/></linearGradient>
     <linearGradient id="glass" x2="1" y2="1">
       <stop stop-color="#ffffff" stop-opacity=".85"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity=".20"/>
     </linearGradient>
-    <linearGradient id="headline" x2="1" y2=".7"><stop offset="0" stop-color="#534395"/><stop offset="0.5" stop-color="#2d528a"/><stop offset="1" stop-color="#146772"/></linearGradient>
+    <linearGradient id="headline" x2="1" y2=".7"><stop offset="0" stop-color="#292929"/><stop offset="0.5" stop-color="#393939"/><stop offset="1" stop-color="#515151"/></linearGradient>
     <linearGradient id="scan">
-      <stop stop-color="#3e81ae" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#3e81ae"/>
-      <stop offset="1" stop-color="#3e81ae" stop-opacity="0"/>
+      <stop stop-color="#767676" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#767676"/>
+      <stop offset="1" stop-color="#767676" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="violet">
-      <stop stop-color="#b59aeb" stop-opacity=".52"/>
-      <stop offset="1" stop-color="#b59aeb" stop-opacity="0"/>
+      <stop stop-color="#a6a6a6" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#a6a6a6" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="blue">
-      <stop stop-color="#a4b9ee" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#a4b9ee" stop-opacity="0"/>
+      <stop stop-color="#b8b8b8" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#b8b8b8" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="mint">
-      <stop stop-color="#9bddd5" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#9bddd5" stop-opacity="0"/>
+      <stop stop-color="#cecece" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#cecece" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <path d="M16 0H0V16" fill="none" stroke="#4669a0" stroke-opacity=".17"/>
+      <path d="M16 0H0V16" fill="none" stroke="#666666" stroke-opacity=".09"/>
     </pattern>
     <clipPath id="frame-clip"><rect x="1" y="1" width="1178" height="608" rx="24"/></clipPath>
     <clipPath id="map-clip"><rect x="58" y="166" width="378" height="384" rx="9"/></clipPath>
@@ -37,8 +37,7 @@
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     .panel-label { font-size: 15px; font-weight: 700; letter-spacing: 2px; }
-    .ascii { font-size: 8px; white-space: pre; }
-    .title { font-size: 112px; font-weight: 700; letter-spacing: -5px; }
+    .ascii { font-size: 8.6px; white-space: pre; }
     @media (prefers-reduced-motion: reduce) {
       .scan { display: none; }
       .intro { opacity: 1 !important; }
@@ -49,392 +48,392 @@
     <rect x="1" y="1" width="1178" height="608" fill="url(#frame)"/>
     <ellipse cx="204" cy="48" rx="570" ry="344" fill="url(#violet)"/>
     <ellipse cx="1020" cy="526" rx="510" ry="356" fill="url(#mint)"/>
-    <rect x="24" y="32" width="1132" height="560" rx="17" fill="#748bb4" opacity=".18"/>
-    <rect x="24" y="24" width="1132" height="562" rx="17" fill="#ffffff" fill-opacity=".72" stroke="#bac7df"/>
+    <rect x="24" y="32" width="1132" height="560" rx="17" fill="#898989" opacity=".18"/>
+    <rect x="24" y="24" width="1132" height="562" rx="17" fill="#ffffff" fill-opacity=".72" stroke="#c6c6c6"/>
   </g>
   <rect x="1" y="1" width="1178" height="608" rx="24" fill="none" stroke="url(#rim)" stroke-width="2"/>
 
-  <path d="M41 25h1098a16 16 0 0 1 16 16v43H25V41a16 16 0 0 1 16-16Z" fill="#fbfaff" fill-opacity=".80"/>
-  <path d="M25 84h1130" stroke="#bac7df"/>
+  <path d="M41 25h1098a16 16 0 0 1 16 16v43H25V41a16 16 0 0 1 16-16Z" fill="#fbfbfb" fill-opacity=".80"/>
+  <path d="M25 84h1130" stroke="#c6c6c6"/>
   <g aria-hidden="true">
-    <circle cx="49" cy="54" r="5" fill="#cc5669"/>
-    <circle cx="66" cy="54" r="5" fill="#a46b20"/>
-    <circle cx="83" cy="54" r="5" fill="#278262"/>
+    <circle cx="49" cy="54" r="5" fill="#707070"/>
+    <circle cx="66" cy="54" r="5" fill="#727272"/>
+    <circle cx="83" cy="54" r="5" fill="#6c6c6c"/>
   </g>
-  <text x="590" y="60" text-anchor="middle" fill="#485876" font-size="17">developer@profile:~</text>
+  <text x="590" y="60" text-anchor="middle" fill="#494949" font-size="17">weisjan@github</text>
 
-  <rect x="42" y="102" width="410" height="466" rx="13" fill="url(#map)" stroke="#bac7df"/>
-  <rect x="468" y="102" width="670" height="466" rx="13" fill="url(#glass)" stroke="#bac7df"/>
+  <rect x="42" y="102" width="410" height="466" rx="13" fill="url(#map)" stroke="#c6c6c6"/>
+  <rect x="468" y="102" width="670" height="466" rx="13" fill="url(#glass)" stroke="#c6c6c6"/>
   <path d="M60 103h374m52 0h634" stroke="url(#rim)" stroke-opacity=".66"/>
 
-  <text x="64" y="141" fill="#485876" class="panel-label">VISUAL.MAP</text>
+  <text x="64" y="141" fill="#494949" class="panel-label">VISUAL.MAP</text>
   <g clip-path="url(#map-clip)" aria-hidden="true">
-    <rect x="58" y="166" width="378" height="384" fill="#f3f5ff"/>
+    <rect x="58" y="166" width="378" height="384" fill="#f6f6f6"/>
     <ellipse cx="245" cy="349" rx="207" ry="167" fill="url(#blue)" opacity=".16"/>
     <rect x="58" y="166" width="378" height="384" fill="url(#grid)"/>
-    <path d="M247 178v358M70 357h354" fill="none" stroke="#b9c9de" opacity=".58" stroke-dasharray="2 6"/>
+    <path d="M247 178v358M70 357h354" fill="none" stroke="#c7c7c7" opacity=".58" stroke-dasharray="2 6"/>
     <g class="intro">
       <animate attributeName="opacity" values=".76;.76;1" keyTimes="0;.19;1" dur="1.08s" fill="freeze"/>
       <text class="ascii" dominant-baseline="central" xml:space="preserve"><tspan
-        x="205.53" y="226.52" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="221.33" y="226.52" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="233.18" y="226.52" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="197.63" y="230.90" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="201.58" y="230.90" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="221.33" y="230.90" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="237.13" y="230.90" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="241.08" y="230.90" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="264.78" y="230.90" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="280.58" y="230.90" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="193.68" y="235.28" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="197.63" y="235.28" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">;</tspan><tspan
-        x="201.58" y="235.28" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="213.43" y="235.28" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="221.33" y="235.28" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="264.78" y="235.28" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="284.53" y="235.28" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="189.73" y="239.66" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="193.68" y="239.66" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="201.58" y="239.66" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="272.68" y="239.66" fill="#82388f" textLength="31.60" lengthAdjust="spacingAndGlyphs">········</tspan><tspan
-        x="185.78" y="244.04" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
-        x="193.68" y="244.04" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="197.63" y="244.04" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="272.68" y="244.04" fill="#82388f" textLength="39.50" lengthAdjust="spacingAndGlyphs">··········</tspan><tspan
-        x="181.83" y="248.42" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="189.73" y="248.42" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="217.38" y="248.42" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="280.58" y="248.42" fill="#82388f" textLength="35.55" lengthAdjust="spacingAndGlyphs">······::·</tspan><tspan
-        x="177.88" y="252.80" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="181.83" y="252.80" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="185.78" y="252.80" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="197.63" y="252.80" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="217.38" y="252.80" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="284.53" y="252.80" fill="#82388f" textLength="35.55" lengthAdjust="spacingAndGlyphs">···:··:··</tspan><tspan
-        x="173.93" y="257.18" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="177.88" y="257.18" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">;;</tspan><tspan
-        x="185.78" y="257.18" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="201.58" y="257.18" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="221.33" y="257.18" fill="#82388f" textLength="23.70" lengthAdjust="spacingAndGlyphs">·····.</tspan><tspan
-        x="248.98" y="257.18" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="280.58" y="257.18" fill="#82388f" textLength="31.60" lengthAdjust="spacingAndGlyphs">··.·:···</tspan><tspan
-        x="312.18" y="257.18" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="316.13" y="257.18" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="173.93" y="261.56" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">:;;:</tspan><tspan
-        x="189.73" y="261.56" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="201.58" y="261.56" fill="#5d4aac" textLength="15.80" lengthAdjust="spacingAndGlyphs">····</tspan><tspan
-        x="221.33" y="261.56" fill="#82388f" textLength="31.60" lengthAdjust="spacingAndGlyphs">··::····</tspan><tspan
-        x="260.83" y="261.56" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="280.58" y="261.56" fill="#82388f" textLength="39.50" lengthAdjust="spacingAndGlyphs">··········</tspan><tspan
-        x="169.98" y="265.94" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="173.93" y="265.94" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">;;</tspan><tspan
-        x="181.83" y="265.94" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
-        x="201.58" y="265.94" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="205.53" y="265.94" fill="#5d4aac" textLength="19.75" lengthAdjust="spacingAndGlyphs">·····</tspan><tspan
-        x="225.28" y="265.94" fill="#82388f" textLength="79.00" lengthAdjust="spacingAndGlyphs">···················:</tspan><tspan
-        x="304.28" y="265.94" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="308.23" y="265.94" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
-        x="169.98" y="270.32" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">:+;:</tspan><tspan
-        x="185.78" y="270.32" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="197.63" y="270.32" fill="#5d4aac" textLength="39.50" lengthAdjust="spacingAndGlyphs">··········</tspan><tspan
-        x="237.13" y="270.32" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">··:</tspan><tspan
-        x="248.98" y="270.32" fill="#a7255c" textLength="11.85" lengthAdjust="spacingAndGlyphs">:;:</tspan><tspan
-        x="260.83" y="270.32" fill="#82388f" textLength="59.25" lengthAdjust="spacingAndGlyphs">:···:::·····:··</tspan><tspan
-        x="169.98" y="274.70" fill="#3256ac" textLength="11.85" lengthAdjust="spacingAndGlyphs">;+;</tspan><tspan
-        x="181.83" y="274.70" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="193.68" y="274.70" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="201.58" y="274.70" fill="#5d4aac" textLength="15.80" lengthAdjust="spacingAndGlyphs">····</tspan><tspan
-        x="217.38" y="274.70" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="225.28" y="274.70" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="237.13" y="274.70" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="245.03" y="274.70" fill="#a7255c" textLength="23.70" lengthAdjust="spacingAndGlyphs">;++++;</tspan><tspan
-        x="268.73" y="274.70" fill="#82388f" textLength="51.35" lengthAdjust="spacingAndGlyphs">:···::·····:·</tspan><tspan
-        x="169.98" y="279.08" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">:++;</tspan><tspan
-        x="185.78" y="279.08" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="189.73" y="279.08" fill="#3256ac" textLength="35.55" lengthAdjust="spacingAndGlyphs">;#*;;;+*+</tspan><tspan
-        x="225.28" y="279.08" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="237.13" y="279.08" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="241.08" y="279.08" fill="#a7255c" textLength="35.55" lengthAdjust="spacingAndGlyphs">;++*#**+:</tspan><tspan
-        x="276.63" y="279.08" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
-        x="284.53" y="279.08" fill="#a7255c" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="292.43" y="279.08" fill="#82388f" textLength="27.65" lengthAdjust="spacingAndGlyphs">·····:·</tspan><tspan
-        x="169.98" y="283.46" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="173.93" y="283.46" fill="#3256ac" textLength="55.30" lengthAdjust="spacingAndGlyphs">;+;;%%#****#+:</tspan><tspan
-        x="229.23" y="283.46" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="237.13" y="283.46" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="241.08" y="283.46" fill="#a7255c" textLength="35.55" lengthAdjust="spacingAndGlyphs">:;+*#%##+</tspan><tspan
-        x="276.63" y="283.46" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="284.53" y="283.46" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="288.48" y="283.46" fill="#82388f" textLength="31.60" lengthAdjust="spacingAndGlyphs">:::····:</tspan><tspan
-        x="173.93" y="287.84" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="177.88" y="287.84" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="181.83" y="287.84" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="185.78" y="287.84" fill="#3256ac" textLength="39.50" lengthAdjust="spacingAndGlyphs">+@#****#*;</tspan><tspan
-        x="225.28" y="287.84" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="241.08" y="287.84" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="248.98" y="287.84" fill="#a7255c" textLength="31.60" lengthAdjust="spacingAndGlyphs">:+#%%%#+</tspan><tspan
-        x="280.58" y="287.84" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="292.43" y="287.84" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="296.38" y="287.84" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="300.33" y="287.84" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="304.28" y="287.84" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
-        x="316.13" y="287.84" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="177.88" y="292.22" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="185.78" y="292.22" fill="#3256ac" textLength="39.50" lengthAdjust="spacingAndGlyphs">*@#*****;:</tspan><tspan
-        x="237.13" y="292.22" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="241.08" y="292.22" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="245.03" y="292.22" fill="#a7255c" textLength="39.50" lengthAdjust="spacingAndGlyphs">;++*#%%%#;</tspan><tspan
-        x="284.53" y="292.22" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
-        x="292.43" y="292.22" fill="#a7255c" textLength="15.80" lengthAdjust="spacingAndGlyphs">::::</tspan><tspan
-        x="308.23" y="292.22" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="316.13" y="292.22" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="185.78" y="296.60" fill="#3256ac" textLength="31.60" lengthAdjust="spacingAndGlyphs">#*;+**+:</tspan><tspan
-        x="217.38" y="296.60" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="225.28" y="296.60" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="233.18" y="296.60" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
-        x="241.08" y="296.60" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="245.03" y="296.60" fill="#a7255c" textLength="39.50" lengthAdjust="spacingAndGlyphs">;+###%%%%+</tspan><tspan
-        x="284.53" y="296.60" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="288.48" y="296.60" fill="#a7255c" textLength="11.85" lengthAdjust="spacingAndGlyphs">:::</tspan><tspan
-        x="300.33" y="296.60" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">:::</tspan><tspan
-        x="312.18" y="296.60" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="316.13" y="296.60" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="181.83" y="300.98" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">;+</tspan><tspan
-        x="189.73" y="300.98" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="197.63" y="300.98" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">+*%+</tspan><tspan
-        x="233.18" y="300.98" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="241.08" y="300.98" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="245.03" y="300.98" fill="#a7255c" textLength="55.30" lengthAdjust="spacingAndGlyphs">;;+*##%%%+::::</tspan><tspan
-        x="300.33" y="300.98" fill="#82388f" textLength="19.75" lengthAdjust="spacingAndGlyphs">·:···</tspan><tspan
-        x="181.83" y="305.36" fill="#3256ac" textLength="31.60" lengthAdjust="spacingAndGlyphs">;****#%;</tspan><tspan
-        x="213.43" y="305.36" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="217.38" y="305.36" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="241.08" y="305.36" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="245.03" y="305.36" fill="#a7255c" textLength="7.90" lengthAdjust="spacingAndGlyphs">;;</tspan><tspan
-        x="252.93" y="305.36" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="256.88" y="305.36" fill="#a7255c" textLength="35.55" lengthAdjust="spacingAndGlyphs">;+#%%%*::</tspan><tspan
-        x="292.43" y="305.36" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="300.33" y="305.36" fill="#a7255c" textLength="15.80" lengthAdjust="spacingAndGlyphs">*#*:</tspan><tspan
-        x="316.13" y="305.36" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="181.83" y="309.74" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">;@*;</tspan><tspan
-        x="197.63" y="309.74" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="201.58" y="309.74" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">;*</tspan><tspan
-        x="209.48" y="309.74" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="213.43" y="309.74" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">;</tspan><tspan
-        x="217.38" y="309.74" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="233.18" y="309.74" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">.··</tspan><tspan
-        x="245.03" y="309.74" fill="#a7255c" textLength="7.90" lengthAdjust="spacingAndGlyphs">;:</tspan><tspan
-        x="252.93" y="309.74" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="256.88" y="309.74" fill="#a7255c" textLength="63.20" lengthAdjust="spacingAndGlyphs">:+#%%@#:;:*@#;*:</tspan><tspan
-        x="181.83" y="314.12" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="185.78" y="314.12" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">*:</tspan><tspan
-        x="197.63" y="314.12" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">:*</tspan><tspan
-        x="205.53" y="314.12" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="209.48" y="314.12" fill="#a7255c" textLength="11.85" lengthAdjust="spacingAndGlyphs">+*;</tspan><tspan
-        x="221.33" y="314.12" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="241.08" y="314.12" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="248.98" y="314.12" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="256.88" y="314.12" fill="#a7255c" textLength="63.20" lengthAdjust="spacingAndGlyphs">;*#%@@%**#%*#;*+</tspan><tspan
-        x="185.78" y="318.50" fill="#3256ac" textLength="19.75" lengthAdjust="spacingAndGlyphs">+*+*;</tspan><tspan
-        x="205.53" y="318.50" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="209.48" y="318.50" fill="#a7255c" textLength="11.85" lengthAdjust="spacingAndGlyphs">+#*</tspan><tspan
-        x="221.33" y="318.50" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="245.03" y="318.50" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="248.98" y="318.50" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="252.93" y="318.50" fill="#a7255c" textLength="67.15" lengthAdjust="spacingAndGlyphs">:+*%%@@@%@@#+#**+</tspan><tspan
-        x="185.78" y="322.88" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">;@@#</tspan><tspan
-        x="201.58" y="322.88" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="205.53" y="322.88" fill="#a7255c" textLength="15.80" lengthAdjust="spacingAndGlyphs">:+##</tspan><tspan
-        x="221.33" y="322.88" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="225.28" y="322.88" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="229.23" y="322.88" fill="#82388f" textLength="23.70" lengthAdjust="spacingAndGlyphs">·····:</tspan><tspan
-        x="252.93" y="322.88" fill="#a7255c" textLength="67.15" lengthAdjust="spacingAndGlyphs">;*#%@@@@@@%+;+##;</tspan><tspan
-        x="185.78" y="327.26" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">;@@%</tspan><tspan
-        x="201.58" y="327.26" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="205.53" y="327.26" fill="#a7255c" textLength="19.75" lengthAdjust="spacingAndGlyphs">+++##</tspan><tspan
-        x="225.28" y="327.26" fill="#82388f" textLength="23.70" lengthAdjust="spacingAndGlyphs">······</tspan><tspan
-        x="248.98" y="327.26" fill="#a7255c" textLength="71.10" lengthAdjust="spacingAndGlyphs">;+#%%@@@@@@%*;;*#:</tspan><tspan
-        x="185.78" y="331.64" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">*@%*</tspan><tspan
-        x="201.58" y="331.64" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">;</tspan><tspan
-        x="205.53" y="331.64" fill="#a7255c" textLength="7.90" lengthAdjust="spacingAndGlyphs">*:</tspan><tspan
-        x="217.38" y="331.64" fill="#a7255c" textLength="7.90" lengthAdjust="spacingAndGlyphs">;#</tspan><tspan
-        x="225.28" y="331.64" fill="#82388f" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="237.13" y="331.64" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="241.08" y="331.64" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
-        x="248.98" y="331.64" fill="#a7255c" textLength="67.15" lengthAdjust="spacingAndGlyphs">+*#%%@@@@@@%*;+*%</tspan><tspan
-        x="316.13" y="331.64" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="185.78" y="336.02" fill="#3256ac" textLength="23.70" lengthAdjust="spacingAndGlyphs">#@@###</tspan><tspan
-        x="209.48" y="336.02" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">;</tspan><tspan
-        x="213.43" y="336.02" fill="#a7255c" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="217.38" y="336.02" fill="#82388f" textLength="27.65" lengthAdjust="spacingAndGlyphs">:······</tspan><tspan
-        x="245.03" y="336.02" fill="#a7255c" textLength="71.10" lengthAdjust="spacingAndGlyphs">;+*##%@@@@@@%+%#%*</tspan><tspan
-        x="185.78" y="340.40" fill="#3256ac" textLength="27.65" lengthAdjust="spacingAndGlyphs">#@@@@##</tspan><tspan
-        x="213.43" y="340.40" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="217.38" y="340.40" fill="#82388f" textLength="23.70" lengthAdjust="spacingAndGlyphs">····::</tspan><tspan
-        x="241.08" y="340.40" fill="#a7255c" textLength="71.10" lengthAdjust="spacingAndGlyphs">:;+*##%@@@@@@**%%*</tspan><tspan
-        x="185.78" y="344.78" fill="#3256ac" textLength="31.60" lengthAdjust="spacingAndGlyphs">*@@@%*#:</tspan><tspan
-        x="217.38" y="344.78" fill="#82388f" textLength="15.80" lengthAdjust="spacingAndGlyphs">··::</tspan><tspan
-        x="233.18" y="344.78" fill="#a7255c" textLength="75.05" lengthAdjust="spacingAndGlyphs">;++++*#%%@@@@@@%%*;</tspan><tspan
-        x="185.78" y="349.16" fill="#3256ac" textLength="31.60" lengthAdjust="spacingAndGlyphs">+@@@@#;:</tspan><tspan
-        x="217.38" y="349.16" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="221.33" y="349.16" fill="#a7255c" textLength="82.95" lengthAdjust="spacingAndGlyphs">:;;:+*++*#%%@@@@@@@@;</tspan><tspan
-        x="185.78" y="353.54" fill="#3256ac" textLength="31.60" lengthAdjust="spacingAndGlyphs">:@@@#+::</tspan><tspan
-        x="217.38" y="353.54" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="221.33" y="353.54" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="225.28" y="353.54" fill="#a7255c" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="233.18" y="353.54" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="237.13" y="353.54" fill="#a7255c" textLength="63.20" lengthAdjust="spacingAndGlyphs">;*+**#%@@@@@@@@@</tspan><tspan
-        x="300.33" y="353.54" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="189.73" y="357.92" fill="#3256ac" textLength="27.65" lengthAdjust="spacingAndGlyphs">@@%***;</tspan><tspan
-        x="217.38" y="357.92" fill="#a7255c" textLength="11.85" lengthAdjust="spacingAndGlyphs">:;;</tspan><tspan
-        x="229.23" y="357.92" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">:·</tspan><tspan
-        x="237.13" y="357.92" fill="#a7255c" textLength="63.20" lengthAdjust="spacingAndGlyphs">:+***#%@@@@@@@@#</tspan><tspan
-        x="189.73" y="362.30" fill="#3256ac" textLength="27.65" lengthAdjust="spacingAndGlyphs">%@#%*++</tspan><tspan
-        x="217.38" y="362.30" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="221.33" y="362.30" fill="#a7255c" textLength="79.00" lengthAdjust="spacingAndGlyphs">;+;::;+*#%%@@@@@@@@*</tspan><tspan
-        x="189.73" y="366.68" fill="#3256ac" textLength="31.60" lengthAdjust="spacingAndGlyphs">*@@@*+#*</tspan><tspan
-        x="221.33" y="366.68" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="225.28" y="366.68" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
-        x="233.18" y="366.68" fill="#a7255c" textLength="67.15" lengthAdjust="spacingAndGlyphs">::;+*#%%@@@@@@@@+</tspan><tspan
-        x="189.73" y="371.06" fill="#3256ac" textLength="31.60" lengthAdjust="spacingAndGlyphs">:@@@@%*;</tspan><tspan
-        x="221.33" y="371.06" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="229.23" y="371.06" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="233.18" y="371.06" fill="#a7255c" textLength="67.15" lengthAdjust="spacingAndGlyphs">::;+*#%@@@@@@@@@;</tspan><tspan
-        x="193.68" y="375.44" fill="#3256ac" textLength="27.65" lengthAdjust="spacingAndGlyphs">%@@@#*:</tspan><tspan
-        x="221.33" y="375.44" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
-        x="229.23" y="375.44" fill="#a7255c" textLength="67.15" lengthAdjust="spacingAndGlyphs">;;;+*#%%@@@@@@@@@</tspan><tspan
-        x="296.38" y="375.44" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="193.68" y="379.82" fill="#3256ac" textLength="27.65" lengthAdjust="spacingAndGlyphs">;@@@%#;</tspan><tspan
-        x="221.33" y="379.82" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="225.28" y="379.82" fill="#a7255c" textLength="71.10" lengthAdjust="spacingAndGlyphs">;++*##%%%%@@@@@@@%</tspan><tspan
-        x="197.63" y="384.20" fill="#3256ac" textLength="23.70" lengthAdjust="spacingAndGlyphs">*@@#*;</tspan><tspan
-        x="221.33" y="384.20" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="225.28" y="384.20" fill="#a7255c" textLength="71.10" lengthAdjust="spacingAndGlyphs">;+*##%%%%%@@@@@@@#</tspan><tspan
-        x="201.58" y="388.58" fill="#3256ac" textLength="19.75" lengthAdjust="spacingAndGlyphs">#@#;;</tspan><tspan
-        x="221.33" y="388.58" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="225.28" y="388.58" fill="#a7255c" textLength="71.10" lengthAdjust="spacingAndGlyphs">;+**#%%%@@@@@@@@@#</tspan><tspan
-        x="205.53" y="392.96" fill="#3256ac" textLength="11.85" lengthAdjust="spacingAndGlyphs">+#+</tspan><tspan
-        x="217.38" y="392.96" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="221.33" y="392.96" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="225.28" y="392.96" fill="#a7255c" textLength="71.10" lengthAdjust="spacingAndGlyphs">:;+*#%%%@@@@@@@@@*</tspan><tspan
-        x="209.48" y="397.34" fill="#3256ac" textLength="19.75" lengthAdjust="spacingAndGlyphs">%@#*;</tspan><tspan
-        x="229.23" y="397.34" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="233.18" y="397.34" fill="#a7255c" textLength="63.20" lengthAdjust="spacingAndGlyphs">;+*#%%@@@@@@@@@*</tspan><tspan
-        x="209.48" y="401.72" fill="#3256ac" textLength="27.65" lengthAdjust="spacingAndGlyphs">%@@@%*;</tspan><tspan
-        x="237.13" y="401.72" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="241.08" y="401.72" fill="#a7255c" textLength="55.30" lengthAdjust="spacingAndGlyphs">;*#%@@@@@@@@@+</tspan><tspan
-        x="205.53" y="406.10" fill="#3256ac" textLength="35.55" lengthAdjust="spacingAndGlyphs">:@@@@@@#;</tspan><tspan
-        x="241.08" y="406.10" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="245.03" y="406.10" fill="#a7255c" textLength="51.35" lengthAdjust="spacingAndGlyphs">;*#@@@@@@@@@+</tspan><tspan
-        x="205.53" y="410.48" fill="#3256ac" textLength="39.50" lengthAdjust="spacingAndGlyphs">;@@@@@@%*:</tspan><tspan
-        x="245.03" y="410.48" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="248.98" y="410.48" fill="#a7255c" textLength="47.40" lengthAdjust="spacingAndGlyphs">+*@@@@@@@@@*</tspan><tspan
-        x="205.53" y="414.86" fill="#3256ac" textLength="39.50" lengthAdjust="spacingAndGlyphs">*@@@@@@@%+</tspan><tspan
-        x="245.03" y="414.86" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="248.98" y="414.86" fill="#a7255c" textLength="47.40" lengthAdjust="spacingAndGlyphs">;*@@@@@@@@@%</tspan><tspan
-        x="201.58" y="419.24" fill="#3256ac" textLength="43.45" lengthAdjust="spacingAndGlyphs">;@@@@@@@@@#</tspan><tspan
-        x="245.03" y="419.24" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="248.98" y="419.24" fill="#a7255c" textLength="51.35" lengthAdjust="spacingAndGlyphs">;#@@@@@@@@@@+</tspan><tspan
-        x="193.68" y="423.62" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="197.63" y="423.62" fill="#3256ac" textLength="47.40" lengthAdjust="spacingAndGlyphs">:;@@@@%%@@@%</tspan><tspan
-        x="245.03" y="423.62" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="248.98" y="423.62" fill="#a7255c" textLength="55.30" lengthAdjust="spacingAndGlyphs">*%@@@@@@@@@@@;</tspan><tspan
-        x="177.88" y="428.00" fill="#5d4aac" textLength="19.75" lengthAdjust="spacingAndGlyphs">·····</tspan><tspan
-        x="197.63" y="428.00" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="201.58" y="428.00" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="205.53" y="428.00" fill="#3256ac" textLength="43.45" lengthAdjust="spacingAndGlyphs">#@@@%#%@@@*</tspan><tspan
-        x="248.98" y="428.00" fill="#a7255c" textLength="55.30" lengthAdjust="spacingAndGlyphs">%@@@@@@@@@@@@*</tspan><tspan
-        x="308.23" y="428.00" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="169.98" y="432.38" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="185.78" y="432.38" fill="#5d4aac" textLength="15.80" lengthAdjust="spacingAndGlyphs">·:··</tspan><tspan
-        x="201.58" y="432.38" fill="#3256ac" textLength="47.40" lengthAdjust="spacingAndGlyphs">::%@@%**#%@%</tspan><tspan
-        x="248.98" y="432.38" fill="#a7255c" textLength="55.30" lengthAdjust="spacingAndGlyphs">#%@@@@@@@@@@@;</tspan><tspan
-        x="304.28" y="432.38" fill="#82388f" textLength="19.75" lengthAdjust="spacingAndGlyphs">·····</tspan><tspan
-        x="158.13" y="436.76" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="185.78" y="436.76" fill="#5d4aac" textLength="23.70" lengthAdjust="spacingAndGlyphs">·:····</tspan><tspan
-        x="209.48" y="436.76" fill="#3256ac" textLength="43.45" lengthAdjust="spacingAndGlyphs">:#@%#+*#%%;</tspan><tspan
-        x="252.93" y="436.76" fill="#a7255c" textLength="47.40" lengthAdjust="spacingAndGlyphs">*%%%@@@@@@@+</tspan><tspan
-        x="304.28" y="436.76" fill="#82388f" textLength="27.65" lengthAdjust="spacingAndGlyphs">·······</tspan><tspan
-        x="146.28" y="441.14" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="185.78" y="441.14" fill="#5d4aac" textLength="31.60" lengthAdjust="spacingAndGlyphs">········</tspan><tspan
-        x="217.38" y="441.14" fill="#3256ac" textLength="35.55" lengthAdjust="spacingAndGlyphs">;##+;+##+</tspan><tspan
-        x="252.93" y="441.14" fill="#a7255c" textLength="43.45" lengthAdjust="spacingAndGlyphs">;*##@@@@@%;</tspan><tspan
-        x="300.33" y="441.14" fill="#82388f" textLength="39.50" lengthAdjust="spacingAndGlyphs">··········</tspan><tspan
-        x="130.48" y="445.52" fill="#5d4aac" textLength="19.75" lengthAdjust="spacingAndGlyphs">·····</tspan><tspan
-        x="189.73" y="445.52" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="205.53" y="445.52" fill="#5d4aac" textLength="19.75" lengthAdjust="spacingAndGlyphs">····.</tspan><tspan
-        x="225.28" y="445.52" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
-        x="233.18" y="445.52" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="241.08" y="445.52" fill="#3256ac" textLength="11.85" lengthAdjust="spacingAndGlyphs">:;;</tspan><tspan
-        x="252.93" y="445.52" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="256.88" y="445.52" fill="#a7255c" textLength="31.60" lengthAdjust="spacingAndGlyphs">;;#@@@%*</tspan><tspan
-        x="288.48" y="445.52" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="296.38" y="445.52" fill="#82388f" textLength="55.30" lengthAdjust="spacingAndGlyphs">··············</tspan><tspan
-        x="118.63" y="449.90" fill="#5d4aac" textLength="19.75" lengthAdjust="spacingAndGlyphs">··::·</tspan><tspan
-        x="189.73" y="449.90" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
-        x="209.48" y="449.90" fill="#5d4aac" textLength="31.60" lengthAdjust="spacingAndGlyphs">········</tspan><tspan
-        x="260.83" y="449.90" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="264.78" y="449.90" fill="#a7255c" textLength="15.80" lengthAdjust="spacingAndGlyphs">;++:</tspan><tspan
-        x="280.58" y="449.90" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="288.48" y="449.90" fill="#82388f" textLength="75.05" lengthAdjust="spacingAndGlyphs">···················</tspan><tspan
-        x="106.78" y="454.28" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
-        x="114.68" y="454.28" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="118.63" y="454.28" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
-        x="189.73" y="454.28" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="213.43" y="454.28" fill="#5d4aac" textLength="23.70" lengthAdjust="spacingAndGlyphs">······</tspan><tspan
-        x="276.63" y="454.28" fill="#82388f" textLength="102.70" lengthAdjust="spacingAndGlyphs">.·························</tspan><tspan
-        x="102.83" y="458.66" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="106.78" y="458.66" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
-        x="110.73" y="458.66" fill="#5d4aac" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
-        x="189.73" y="458.66" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="217.38" y="458.66" fill="#5d4aac" textLength="15.80" lengthAdjust="spacingAndGlyphs">····</tspan><tspan
-        x="264.78" y="458.66" fill="#82388f" textLength="122.45" lengthAdjust="spacingAndGlyphs">·······························</tspan><tspan
-        x="98.88" y="463.04" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="102.83" y="463.04" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">;:</tspan><tspan
-        x="110.73" y="463.04" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="225.28" y="463.04" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="264.78" y="463.04" fill="#82388f" textLength="126.40" lengthAdjust="spacingAndGlyphs">································</tspan><tspan
-        x="94.93" y="467.42" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="98.88" y="467.42" fill="#3256ac" textLength="11.85" lengthAdjust="spacingAndGlyphs">;;:</tspan><tspan
-        x="110.73" y="467.42" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="260.83" y="467.42" fill="#82388f" textLength="138.25" lengthAdjust="spacingAndGlyphs">.··································</tspan><tspan
-        x="94.93" y="471.80" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">:;::</tspan><tspan
-        x="110.73" y="471.80" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="248.98" y="471.80" fill="#82388f" textLength="150.10" lengthAdjust="spacingAndGlyphs">·.····································</tspan><tspan
-        x="90.98" y="476.18" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="94.93" y="476.18" fill="#3256ac" textLength="11.85" lengthAdjust="spacingAndGlyphs">:::</tspan><tspan
-        x="106.78" y="476.18" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="241.08" y="476.18" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="248.98" y="476.18" fill="#82388f" textLength="154.05" lengthAdjust="spacingAndGlyphs">...·························..········.</tspan><tspan
-        x="90.98" y="480.56" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">··::</tspan><tspan
-        x="106.78" y="480.56" fill="#5d4aac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="241.08" y="480.56" fill="#82388f" textLength="114.55" lengthAdjust="spacingAndGlyphs">..........················.·.</tspan><tspan
-        x="363.53" y="480.56" fill="#82388f" textLength="39.50" lengthAdjust="spacingAndGlyphs">·...······</tspan><tspan
-        x="90.98" y="484.94" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="98.88" y="484.94" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">:·</tspan><tspan
-        x="106.78" y="484.94" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="110.73" y="484.94" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="150.23" y="484.94" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="241.08" y="484.94" fill="#82388f" textLength="110.60" lengthAdjust="spacingAndGlyphs">............................</tspan><tspan
-        x="359.58" y="484.94" fill="#82388f" textLength="43.45" lengthAdjust="spacingAndGlyphs">......····.</tspan><tspan
-        x="87.03" y="489.32" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">..</tspan><tspan
-        x="98.88" y="489.32" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
-        x="106.78" y="489.32" fill="#5d4aac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="110.73" y="489.32" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
-        x="150.23" y="489.32" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="268.73" y="489.32" fill="#82388f" textLength="79.00" lengthAdjust="spacingAndGlyphs">....................</tspan><tspan
-        x="359.58" y="489.32" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="371.43" y="489.32" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="383.28" y="489.32" fill="#82388f" textLength="19.75" lengthAdjust="spacingAndGlyphs">.....</tspan><tspan
-        x="87.03" y="493.70" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="98.88" y="493.70" fill="#3256ac" textLength="15.80" lengthAdjust="spacingAndGlyphs">·...</tspan><tspan
-        x="316.13" y="493.70" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="327.98" y="493.70" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="335.88" y="493.70" fill="#82388f" textLength="7.90" lengthAdjust="spacingAndGlyphs">..</tspan><tspan
-        x="359.58" y="493.70" fill="#82388f" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
-        x="383.28" y="493.70" fill="#82388f" textLength="19.75" lengthAdjust="spacingAndGlyphs">.....</tspan><tspan
-        x="98.88" y="498.08" fill="#3256ac" textLength="7.90" lengthAdjust="spacingAndGlyphs">..</tspan><tspan
-        x="110.73" y="498.08" fill="#3256ac" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan></text>
+        x="205.53" y="226.52" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="221.33" y="226.52" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="233.18" y="226.52" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="197.63" y="230.90" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="201.58" y="230.90" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="221.33" y="230.90" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="237.13" y="230.90" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="241.08" y="230.90" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="264.78" y="230.90" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="280.58" y="230.90" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="193.68" y="235.28" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="197.63" y="235.28" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">;</tspan><tspan
+        x="201.58" y="235.28" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="213.43" y="235.28" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="221.33" y="235.28" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="264.78" y="235.28" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="284.53" y="235.28" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="189.73" y="239.66" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="193.68" y="239.66" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="201.58" y="239.66" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="272.68" y="239.66" fill="#434343" stroke="#434343" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">········</tspan><tspan
+        x="185.78" y="244.04" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
+        x="193.68" y="244.04" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="197.63" y="244.04" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="272.68" y="244.04" fill="#434343" stroke="#434343" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">··········</tspan><tspan
+        x="181.83" y="248.42" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="189.73" y="248.42" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="217.38" y="248.42" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="280.58" y="248.42" fill="#434343" stroke="#434343" stroke-width=".32" textLength="35.55" lengthAdjust="spacingAndGlyphs">······::·</tspan><tspan
+        x="177.88" y="252.80" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="181.83" y="252.80" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="185.78" y="252.80" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="197.63" y="252.80" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="217.38" y="252.80" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="284.53" y="252.80" fill="#434343" stroke="#434343" stroke-width=".32" textLength="35.55" lengthAdjust="spacingAndGlyphs">···:··:··</tspan><tspan
+        x="173.93" y="257.18" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="177.88" y="257.18" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">;;</tspan><tspan
+        x="185.78" y="257.18" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="201.58" y="257.18" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="221.33" y="257.18" fill="#434343" stroke="#434343" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">·····.</tspan><tspan
+        x="248.98" y="257.18" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="280.58" y="257.18" fill="#434343" stroke="#434343" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">··.·:···</tspan><tspan
+        x="312.18" y="257.18" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="316.13" y="257.18" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="173.93" y="261.56" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">:;;:</tspan><tspan
+        x="189.73" y="261.56" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="201.58" y="261.56" fill="#575757" stroke="#575757" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">····</tspan><tspan
+        x="221.33" y="261.56" fill="#434343" stroke="#434343" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">··::····</tspan><tspan
+        x="260.83" y="261.56" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="280.58" y="261.56" fill="#434343" stroke="#434343" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">··········</tspan><tspan
+        x="169.98" y="265.94" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="173.93" y="265.94" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">;;</tspan><tspan
+        x="181.83" y="265.94" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
+        x="201.58" y="265.94" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="205.53" y="265.94" fill="#575757" stroke="#575757" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">·····</tspan><tspan
+        x="225.28" y="265.94" fill="#434343" stroke="#434343" stroke-width=".32" textLength="79.00" lengthAdjust="spacingAndGlyphs">···················:</tspan><tspan
+        x="304.28" y="265.94" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="308.23" y="265.94" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
+        x="169.98" y="270.32" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">:+;:</tspan><tspan
+        x="185.78" y="270.32" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="197.63" y="270.32" fill="#575757" stroke="#575757" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">··········</tspan><tspan
+        x="237.13" y="270.32" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">··:</tspan><tspan
+        x="248.98" y="270.32" fill="#292929" stroke="#292929" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:;:</tspan><tspan
+        x="260.83" y="270.32" fill="#434343" stroke="#434343" stroke-width=".32" textLength="59.25" lengthAdjust="spacingAndGlyphs">:···:::·····:··</tspan><tspan
+        x="169.98" y="274.70" fill="#343434" stroke="#343434" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">;+;</tspan><tspan
+        x="181.83" y="274.70" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="193.68" y="274.70" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="201.58" y="274.70" fill="#575757" stroke="#575757" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">····</tspan><tspan
+        x="217.38" y="274.70" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="225.28" y="274.70" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="237.13" y="274.70" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="245.03" y="274.70" fill="#292929" stroke="#292929" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">;++++;</tspan><tspan
+        x="268.73" y="274.70" fill="#434343" stroke="#434343" stroke-width=".32" textLength="51.35" lengthAdjust="spacingAndGlyphs">:···::·····:·</tspan><tspan
+        x="169.98" y="279.08" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">:++;</tspan><tspan
+        x="185.78" y="279.08" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="189.73" y="279.08" fill="#343434" stroke="#343434" stroke-width=".32" textLength="35.55" lengthAdjust="spacingAndGlyphs">;#*;;;+*+</tspan><tspan
+        x="225.28" y="279.08" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="237.13" y="279.08" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="241.08" y="279.08" fill="#292929" stroke="#292929" stroke-width=".32" textLength="35.55" lengthAdjust="spacingAndGlyphs">;++*#**+:</tspan><tspan
+        x="276.63" y="279.08" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
+        x="284.53" y="279.08" fill="#292929" stroke="#292929" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="292.43" y="279.08" fill="#434343" stroke="#434343" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">·····:·</tspan><tspan
+        x="169.98" y="283.46" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="173.93" y="283.46" fill="#343434" stroke="#343434" stroke-width=".32" textLength="55.30" lengthAdjust="spacingAndGlyphs">;+;;%%#****#+:</tspan><tspan
+        x="229.23" y="283.46" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="237.13" y="283.46" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="241.08" y="283.46" fill="#292929" stroke="#292929" stroke-width=".32" textLength="35.55" lengthAdjust="spacingAndGlyphs">:;+*#%##+</tspan><tspan
+        x="276.63" y="283.46" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="284.53" y="283.46" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="288.48" y="283.46" fill="#434343" stroke="#434343" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">:::····:</tspan><tspan
+        x="173.93" y="287.84" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="177.88" y="287.84" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="181.83" y="287.84" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="185.78" y="287.84" fill="#343434" stroke="#343434" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">+@#****#*;</tspan><tspan
+        x="225.28" y="287.84" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="241.08" y="287.84" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="248.98" y="287.84" fill="#292929" stroke="#292929" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">:+#%%%#+</tspan><tspan
+        x="280.58" y="287.84" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="292.43" y="287.84" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="296.38" y="287.84" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="300.33" y="287.84" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="304.28" y="287.84" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
+        x="316.13" y="287.84" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="177.88" y="292.22" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="185.78" y="292.22" fill="#343434" stroke="#343434" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">*@#*****;:</tspan><tspan
+        x="237.13" y="292.22" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="241.08" y="292.22" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="245.03" y="292.22" fill="#292929" stroke="#292929" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">;++*#%%%#;</tspan><tspan
+        x="284.53" y="292.22" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
+        x="292.43" y="292.22" fill="#292929" stroke="#292929" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">::::</tspan><tspan
+        x="308.23" y="292.22" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="316.13" y="292.22" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="185.78" y="296.60" fill="#343434" stroke="#343434" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">#*;+**+:</tspan><tspan
+        x="217.38" y="296.60" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="225.28" y="296.60" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="233.18" y="296.60" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
+        x="241.08" y="296.60" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="245.03" y="296.60" fill="#292929" stroke="#292929" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">;+###%%%%+</tspan><tspan
+        x="284.53" y="296.60" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="288.48" y="296.60" fill="#292929" stroke="#292929" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:::</tspan><tspan
+        x="300.33" y="296.60" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:::</tspan><tspan
+        x="312.18" y="296.60" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="316.13" y="296.60" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="181.83" y="300.98" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">;+</tspan><tspan
+        x="189.73" y="300.98" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="197.63" y="300.98" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">+*%+</tspan><tspan
+        x="233.18" y="300.98" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="241.08" y="300.98" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="245.03" y="300.98" fill="#292929" stroke="#292929" stroke-width=".32" textLength="55.30" lengthAdjust="spacingAndGlyphs">;;+*##%%%+::::</tspan><tspan
+        x="300.33" y="300.98" fill="#434343" stroke="#434343" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">·:···</tspan><tspan
+        x="181.83" y="305.36" fill="#343434" stroke="#343434" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">;****#%;</tspan><tspan
+        x="213.43" y="305.36" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="217.38" y="305.36" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="241.08" y="305.36" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="245.03" y="305.36" fill="#292929" stroke="#292929" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">;;</tspan><tspan
+        x="252.93" y="305.36" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="256.88" y="305.36" fill="#292929" stroke="#292929" stroke-width=".32" textLength="35.55" lengthAdjust="spacingAndGlyphs">;+#%%%*::</tspan><tspan
+        x="292.43" y="305.36" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="300.33" y="305.36" fill="#292929" stroke="#292929" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">*#*:</tspan><tspan
+        x="316.13" y="305.36" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="181.83" y="309.74" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">;@*;</tspan><tspan
+        x="197.63" y="309.74" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="201.58" y="309.74" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">;*</tspan><tspan
+        x="209.48" y="309.74" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="213.43" y="309.74" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">;</tspan><tspan
+        x="217.38" y="309.74" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="233.18" y="309.74" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">.··</tspan><tspan
+        x="245.03" y="309.74" fill="#292929" stroke="#292929" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">;:</tspan><tspan
+        x="252.93" y="309.74" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="256.88" y="309.74" fill="#292929" stroke="#292929" stroke-width=".32" textLength="63.20" lengthAdjust="spacingAndGlyphs">:+#%%@#:;:*@#;*:</tspan><tspan
+        x="181.83" y="314.12" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="185.78" y="314.12" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">*:</tspan><tspan
+        x="197.63" y="314.12" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">:*</tspan><tspan
+        x="205.53" y="314.12" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="209.48" y="314.12" fill="#292929" stroke="#292929" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">+*;</tspan><tspan
+        x="221.33" y="314.12" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="241.08" y="314.12" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="248.98" y="314.12" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="256.88" y="314.12" fill="#292929" stroke="#292929" stroke-width=".32" textLength="63.20" lengthAdjust="spacingAndGlyphs">;*#%@@%**#%*#;*+</tspan><tspan
+        x="185.78" y="318.50" fill="#343434" stroke="#343434" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">+*+*;</tspan><tspan
+        x="205.53" y="318.50" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="209.48" y="318.50" fill="#292929" stroke="#292929" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">+#*</tspan><tspan
+        x="221.33" y="318.50" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="245.03" y="318.50" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="248.98" y="318.50" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="252.93" y="318.50" fill="#292929" stroke="#292929" stroke-width=".32" textLength="67.15" lengthAdjust="spacingAndGlyphs">:+*%%@@@%@@#+#**+</tspan><tspan
+        x="185.78" y="322.88" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">;@@#</tspan><tspan
+        x="201.58" y="322.88" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="205.53" y="322.88" fill="#292929" stroke="#292929" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">:+##</tspan><tspan
+        x="221.33" y="322.88" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="225.28" y="322.88" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="229.23" y="322.88" fill="#434343" stroke="#434343" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">·····:</tspan><tspan
+        x="252.93" y="322.88" fill="#292929" stroke="#292929" stroke-width=".32" textLength="67.15" lengthAdjust="spacingAndGlyphs">;*#%@@@@@@%+;+##;</tspan><tspan
+        x="185.78" y="327.26" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">;@@%</tspan><tspan
+        x="201.58" y="327.26" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="205.53" y="327.26" fill="#292929" stroke="#292929" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">+++##</tspan><tspan
+        x="225.28" y="327.26" fill="#434343" stroke="#434343" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">······</tspan><tspan
+        x="248.98" y="327.26" fill="#292929" stroke="#292929" stroke-width=".32" textLength="71.10" lengthAdjust="spacingAndGlyphs">;+#%%@@@@@@%*;;*#:</tspan><tspan
+        x="185.78" y="331.64" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">*@%*</tspan><tspan
+        x="201.58" y="331.64" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">;</tspan><tspan
+        x="205.53" y="331.64" fill="#292929" stroke="#292929" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">*:</tspan><tspan
+        x="217.38" y="331.64" fill="#292929" stroke="#292929" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">;#</tspan><tspan
+        x="225.28" y="331.64" fill="#434343" stroke="#434343" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="237.13" y="331.64" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="241.08" y="331.64" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
+        x="248.98" y="331.64" fill="#292929" stroke="#292929" stroke-width=".32" textLength="67.15" lengthAdjust="spacingAndGlyphs">+*#%%@@@@@@%*;+*%</tspan><tspan
+        x="316.13" y="331.64" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="185.78" y="336.02" fill="#343434" stroke="#343434" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">#@@###</tspan><tspan
+        x="209.48" y="336.02" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">;</tspan><tspan
+        x="213.43" y="336.02" fill="#292929" stroke="#292929" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="217.38" y="336.02" fill="#434343" stroke="#434343" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">:······</tspan><tspan
+        x="245.03" y="336.02" fill="#292929" stroke="#292929" stroke-width=".32" textLength="71.10" lengthAdjust="spacingAndGlyphs">;+*##%@@@@@@%+%#%*</tspan><tspan
+        x="185.78" y="340.40" fill="#343434" stroke="#343434" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">#@@@@##</tspan><tspan
+        x="213.43" y="340.40" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="217.38" y="340.40" fill="#434343" stroke="#434343" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">····::</tspan><tspan
+        x="241.08" y="340.40" fill="#292929" stroke="#292929" stroke-width=".32" textLength="71.10" lengthAdjust="spacingAndGlyphs">:;+*##%@@@@@@**%%*</tspan><tspan
+        x="185.78" y="344.78" fill="#343434" stroke="#343434" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">*@@@%*#:</tspan><tspan
+        x="217.38" y="344.78" fill="#434343" stroke="#434343" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">··::</tspan><tspan
+        x="233.18" y="344.78" fill="#292929" stroke="#292929" stroke-width=".32" textLength="75.05" lengthAdjust="spacingAndGlyphs">;++++*#%%@@@@@@%%*;</tspan><tspan
+        x="185.78" y="349.16" fill="#343434" stroke="#343434" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">+@@@@#;:</tspan><tspan
+        x="217.38" y="349.16" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="221.33" y="349.16" fill="#292929" stroke="#292929" stroke-width=".32" textLength="82.95" lengthAdjust="spacingAndGlyphs">:;;:+*++*#%%@@@@@@@@;</tspan><tspan
+        x="185.78" y="353.54" fill="#343434" stroke="#343434" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">:@@@#+::</tspan><tspan
+        x="217.38" y="353.54" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="221.33" y="353.54" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="225.28" y="353.54" fill="#292929" stroke="#292929" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="233.18" y="353.54" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="237.13" y="353.54" fill="#292929" stroke="#292929" stroke-width=".32" textLength="63.20" lengthAdjust="spacingAndGlyphs">;*+**#%@@@@@@@@@</tspan><tspan
+        x="300.33" y="353.54" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="189.73" y="357.92" fill="#343434" stroke="#343434" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">@@%***;</tspan><tspan
+        x="217.38" y="357.92" fill="#292929" stroke="#292929" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:;;</tspan><tspan
+        x="229.23" y="357.92" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">:·</tspan><tspan
+        x="237.13" y="357.92" fill="#292929" stroke="#292929" stroke-width=".32" textLength="63.20" lengthAdjust="spacingAndGlyphs">:+***#%@@@@@@@@#</tspan><tspan
+        x="189.73" y="362.30" fill="#343434" stroke="#343434" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">%@#%*++</tspan><tspan
+        x="217.38" y="362.30" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="221.33" y="362.30" fill="#292929" stroke="#292929" stroke-width=".32" textLength="79.00" lengthAdjust="spacingAndGlyphs">;+;::;+*#%%@@@@@@@@*</tspan><tspan
+        x="189.73" y="366.68" fill="#343434" stroke="#343434" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">*@@@*+#*</tspan><tspan
+        x="221.33" y="366.68" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="225.28" y="366.68" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
+        x="233.18" y="366.68" fill="#292929" stroke="#292929" stroke-width=".32" textLength="67.15" lengthAdjust="spacingAndGlyphs">::;+*#%%@@@@@@@@+</tspan><tspan
+        x="189.73" y="371.06" fill="#343434" stroke="#343434" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">:@@@@%*;</tspan><tspan
+        x="221.33" y="371.06" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="229.23" y="371.06" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="233.18" y="371.06" fill="#292929" stroke="#292929" stroke-width=".32" textLength="67.15" lengthAdjust="spacingAndGlyphs">::;+*#%@@@@@@@@@;</tspan><tspan
+        x="193.68" y="375.44" fill="#343434" stroke="#343434" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">%@@@#*:</tspan><tspan
+        x="221.33" y="375.44" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
+        x="229.23" y="375.44" fill="#292929" stroke="#292929" stroke-width=".32" textLength="67.15" lengthAdjust="spacingAndGlyphs">;;;+*#%%@@@@@@@@@</tspan><tspan
+        x="296.38" y="375.44" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="193.68" y="379.82" fill="#343434" stroke="#343434" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">;@@@%#;</tspan><tspan
+        x="221.33" y="379.82" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="225.28" y="379.82" fill="#292929" stroke="#292929" stroke-width=".32" textLength="71.10" lengthAdjust="spacingAndGlyphs">;++*##%%%%@@@@@@@%</tspan><tspan
+        x="197.63" y="384.20" fill="#343434" stroke="#343434" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">*@@#*;</tspan><tspan
+        x="221.33" y="384.20" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="225.28" y="384.20" fill="#292929" stroke="#292929" stroke-width=".32" textLength="71.10" lengthAdjust="spacingAndGlyphs">;+*##%%%%%@@@@@@@#</tspan><tspan
+        x="201.58" y="388.58" fill="#343434" stroke="#343434" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">#@#;;</tspan><tspan
+        x="221.33" y="388.58" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="225.28" y="388.58" fill="#292929" stroke="#292929" stroke-width=".32" textLength="71.10" lengthAdjust="spacingAndGlyphs">;+**#%%%@@@@@@@@@#</tspan><tspan
+        x="205.53" y="392.96" fill="#343434" stroke="#343434" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">+#+</tspan><tspan
+        x="217.38" y="392.96" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="221.33" y="392.96" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="225.28" y="392.96" fill="#292929" stroke="#292929" stroke-width=".32" textLength="71.10" lengthAdjust="spacingAndGlyphs">:;+*#%%%@@@@@@@@@*</tspan><tspan
+        x="209.48" y="397.34" fill="#343434" stroke="#343434" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">%@#*;</tspan><tspan
+        x="229.23" y="397.34" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="233.18" y="397.34" fill="#292929" stroke="#292929" stroke-width=".32" textLength="63.20" lengthAdjust="spacingAndGlyphs">;+*#%%@@@@@@@@@*</tspan><tspan
+        x="209.48" y="401.72" fill="#343434" stroke="#343434" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">%@@@%*;</tspan><tspan
+        x="237.13" y="401.72" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="241.08" y="401.72" fill="#292929" stroke="#292929" stroke-width=".32" textLength="55.30" lengthAdjust="spacingAndGlyphs">;*#%@@@@@@@@@+</tspan><tspan
+        x="205.53" y="406.10" fill="#343434" stroke="#343434" stroke-width=".32" textLength="35.55" lengthAdjust="spacingAndGlyphs">:@@@@@@#;</tspan><tspan
+        x="241.08" y="406.10" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="245.03" y="406.10" fill="#292929" stroke="#292929" stroke-width=".32" textLength="51.35" lengthAdjust="spacingAndGlyphs">;*#@@@@@@@@@+</tspan><tspan
+        x="205.53" y="410.48" fill="#343434" stroke="#343434" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">;@@@@@@%*:</tspan><tspan
+        x="245.03" y="410.48" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="248.98" y="410.48" fill="#292929" stroke="#292929" stroke-width=".32" textLength="47.40" lengthAdjust="spacingAndGlyphs">+*@@@@@@@@@*</tspan><tspan
+        x="205.53" y="414.86" fill="#343434" stroke="#343434" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">*@@@@@@@%+</tspan><tspan
+        x="245.03" y="414.86" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="248.98" y="414.86" fill="#292929" stroke="#292929" stroke-width=".32" textLength="47.40" lengthAdjust="spacingAndGlyphs">;*@@@@@@@@@%</tspan><tspan
+        x="201.58" y="419.24" fill="#343434" stroke="#343434" stroke-width=".32" textLength="43.45" lengthAdjust="spacingAndGlyphs">;@@@@@@@@@#</tspan><tspan
+        x="245.03" y="419.24" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="248.98" y="419.24" fill="#292929" stroke="#292929" stroke-width=".32" textLength="51.35" lengthAdjust="spacingAndGlyphs">;#@@@@@@@@@@+</tspan><tspan
+        x="193.68" y="423.62" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="197.63" y="423.62" fill="#343434" stroke="#343434" stroke-width=".32" textLength="47.40" lengthAdjust="spacingAndGlyphs">:;@@@@%%@@@%</tspan><tspan
+        x="245.03" y="423.62" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="248.98" y="423.62" fill="#292929" stroke="#292929" stroke-width=".32" textLength="55.30" lengthAdjust="spacingAndGlyphs">*%@@@@@@@@@@@;</tspan><tspan
+        x="177.88" y="428.00" fill="#575757" stroke="#575757" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">·····</tspan><tspan
+        x="197.63" y="428.00" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="201.58" y="428.00" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="205.53" y="428.00" fill="#343434" stroke="#343434" stroke-width=".32" textLength="43.45" lengthAdjust="spacingAndGlyphs">#@@@%#%@@@*</tspan><tspan
+        x="248.98" y="428.00" fill="#292929" stroke="#292929" stroke-width=".32" textLength="55.30" lengthAdjust="spacingAndGlyphs">%@@@@@@@@@@@@*</tspan><tspan
+        x="308.23" y="428.00" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="169.98" y="432.38" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="185.78" y="432.38" fill="#575757" stroke="#575757" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">·:··</tspan><tspan
+        x="201.58" y="432.38" fill="#343434" stroke="#343434" stroke-width=".32" textLength="47.40" lengthAdjust="spacingAndGlyphs">::%@@%**#%@%</tspan><tspan
+        x="248.98" y="432.38" fill="#292929" stroke="#292929" stroke-width=".32" textLength="55.30" lengthAdjust="spacingAndGlyphs">#%@@@@@@@@@@@;</tspan><tspan
+        x="304.28" y="432.38" fill="#434343" stroke="#434343" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">·····</tspan><tspan
+        x="158.13" y="436.76" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="185.78" y="436.76" fill="#575757" stroke="#575757" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">·:····</tspan><tspan
+        x="209.48" y="436.76" fill="#343434" stroke="#343434" stroke-width=".32" textLength="43.45" lengthAdjust="spacingAndGlyphs">:#@%#+*#%%;</tspan><tspan
+        x="252.93" y="436.76" fill="#292929" stroke="#292929" stroke-width=".32" textLength="47.40" lengthAdjust="spacingAndGlyphs">*%%%@@@@@@@+</tspan><tspan
+        x="304.28" y="436.76" fill="#434343" stroke="#434343" stroke-width=".32" textLength="27.65" lengthAdjust="spacingAndGlyphs">·······</tspan><tspan
+        x="146.28" y="441.14" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="185.78" y="441.14" fill="#575757" stroke="#575757" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">········</tspan><tspan
+        x="217.38" y="441.14" fill="#343434" stroke="#343434" stroke-width=".32" textLength="35.55" lengthAdjust="spacingAndGlyphs">;##+;+##+</tspan><tspan
+        x="252.93" y="441.14" fill="#292929" stroke="#292929" stroke-width=".32" textLength="43.45" lengthAdjust="spacingAndGlyphs">;*##@@@@@%;</tspan><tspan
+        x="300.33" y="441.14" fill="#434343" stroke="#434343" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">··········</tspan><tspan
+        x="130.48" y="445.52" fill="#575757" stroke="#575757" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">·····</tspan><tspan
+        x="189.73" y="445.52" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="205.53" y="445.52" fill="#575757" stroke="#575757" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">····.</tspan><tspan
+        x="225.28" y="445.52" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">::</tspan><tspan
+        x="233.18" y="445.52" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="241.08" y="445.52" fill="#343434" stroke="#343434" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:;;</tspan><tspan
+        x="252.93" y="445.52" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="256.88" y="445.52" fill="#292929" stroke="#292929" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">;;#@@@%*</tspan><tspan
+        x="288.48" y="445.52" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="296.38" y="445.52" fill="#434343" stroke="#434343" stroke-width=".32" textLength="55.30" lengthAdjust="spacingAndGlyphs">··············</tspan><tspan
+        x="118.63" y="449.90" fill="#575757" stroke="#575757" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">··::·</tspan><tspan
+        x="189.73" y="449.90" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">···</tspan><tspan
+        x="209.48" y="449.90" fill="#575757" stroke="#575757" stroke-width=".32" textLength="31.60" lengthAdjust="spacingAndGlyphs">········</tspan><tspan
+        x="260.83" y="449.90" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="264.78" y="449.90" fill="#292929" stroke="#292929" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">;++:</tspan><tspan
+        x="280.58" y="449.90" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="288.48" y="449.90" fill="#434343" stroke="#434343" stroke-width=".32" textLength="75.05" lengthAdjust="spacingAndGlyphs">···················</tspan><tspan
+        x="106.78" y="454.28" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">·:</tspan><tspan
+        x="114.68" y="454.28" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="118.63" y="454.28" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
+        x="189.73" y="454.28" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="213.43" y="454.28" fill="#575757" stroke="#575757" stroke-width=".32" textLength="23.70" lengthAdjust="spacingAndGlyphs">······</tspan><tspan
+        x="276.63" y="454.28" fill="#434343" stroke="#434343" stroke-width=".32" textLength="102.70" lengthAdjust="spacingAndGlyphs">.·························</tspan><tspan
+        x="102.83" y="458.66" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="106.78" y="458.66" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">:</tspan><tspan
+        x="110.73" y="458.66" fill="#575757" stroke="#575757" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:··</tspan><tspan
+        x="189.73" y="458.66" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="217.38" y="458.66" fill="#575757" stroke="#575757" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">····</tspan><tspan
+        x="264.78" y="458.66" fill="#434343" stroke="#434343" stroke-width=".32" textLength="122.45" lengthAdjust="spacingAndGlyphs">·······························</tspan><tspan
+        x="98.88" y="463.04" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="102.83" y="463.04" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">;:</tspan><tspan
+        x="110.73" y="463.04" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="225.28" y="463.04" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="264.78" y="463.04" fill="#434343" stroke="#434343" stroke-width=".32" textLength="126.40" lengthAdjust="spacingAndGlyphs">································</tspan><tspan
+        x="94.93" y="467.42" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="98.88" y="467.42" fill="#343434" stroke="#343434" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">;;:</tspan><tspan
+        x="110.73" y="467.42" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="260.83" y="467.42" fill="#434343" stroke="#434343" stroke-width=".32" textLength="138.25" lengthAdjust="spacingAndGlyphs">.··································</tspan><tspan
+        x="94.93" y="471.80" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">:;::</tspan><tspan
+        x="110.73" y="471.80" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="248.98" y="471.80" fill="#434343" stroke="#434343" stroke-width=".32" textLength="150.10" lengthAdjust="spacingAndGlyphs">·.····································</tspan><tspan
+        x="90.98" y="476.18" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="94.93" y="476.18" fill="#343434" stroke="#343434" stroke-width=".32" textLength="11.85" lengthAdjust="spacingAndGlyphs">:::</tspan><tspan
+        x="106.78" y="476.18" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="241.08" y="476.18" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="248.98" y="476.18" fill="#434343" stroke="#434343" stroke-width=".32" textLength="154.05" lengthAdjust="spacingAndGlyphs">...·························..········.</tspan><tspan
+        x="90.98" y="480.56" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">··::</tspan><tspan
+        x="106.78" y="480.56" fill="#575757" stroke="#575757" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="241.08" y="480.56" fill="#434343" stroke="#434343" stroke-width=".32" textLength="114.55" lengthAdjust="spacingAndGlyphs">..........················.·.</tspan><tspan
+        x="363.53" y="480.56" fill="#434343" stroke="#434343" stroke-width=".32" textLength="39.50" lengthAdjust="spacingAndGlyphs">·...······</tspan><tspan
+        x="90.98" y="484.94" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="98.88" y="484.94" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">:·</tspan><tspan
+        x="106.78" y="484.94" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="110.73" y="484.94" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="150.23" y="484.94" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="241.08" y="484.94" fill="#434343" stroke="#434343" stroke-width=".32" textLength="110.60" lengthAdjust="spacingAndGlyphs">............................</tspan><tspan
+        x="359.58" y="484.94" fill="#434343" stroke="#434343" stroke-width=".32" textLength="43.45" lengthAdjust="spacingAndGlyphs">......····.</tspan><tspan
+        x="87.03" y="489.32" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">..</tspan><tspan
+        x="98.88" y="489.32" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">··</tspan><tspan
+        x="106.78" y="489.32" fill="#575757" stroke="#575757" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="110.73" y="489.32" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">·</tspan><tspan
+        x="150.23" y="489.32" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="268.73" y="489.32" fill="#434343" stroke="#434343" stroke-width=".32" textLength="79.00" lengthAdjust="spacingAndGlyphs">....................</tspan><tspan
+        x="359.58" y="489.32" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="371.43" y="489.32" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="383.28" y="489.32" fill="#434343" stroke="#434343" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">.....</tspan><tspan
+        x="87.03" y="493.70" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="98.88" y="493.70" fill="#343434" stroke="#343434" stroke-width=".32" textLength="15.80" lengthAdjust="spacingAndGlyphs">·...</tspan><tspan
+        x="316.13" y="493.70" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="327.98" y="493.70" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="335.88" y="493.70" fill="#434343" stroke="#434343" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">..</tspan><tspan
+        x="359.58" y="493.70" fill="#434343" stroke="#434343" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan><tspan
+        x="383.28" y="493.70" fill="#434343" stroke="#434343" stroke-width=".32" textLength="19.75" lengthAdjust="spacingAndGlyphs">.....</tspan><tspan
+        x="98.88" y="498.08" fill="#343434" stroke="#343434" stroke-width=".32" textLength="7.90" lengthAdjust="spacingAndGlyphs">..</tspan><tspan
+        x="110.73" y="498.08" fill="#343434" stroke="#343434" stroke-width=".32" textLength="3.95" lengthAdjust="spacingAndGlyphs">.</tspan></text>
     </g>
     <g class="scan" opacity="0">
       <animate attributeName="opacity" values="0;0;.32;.32;0;0" keyTimes="0;.10;.24;.68;.79;1" dur="15s" repeatCount="indefinite"/>
@@ -443,22 +442,56 @@
         values="0 0;0 368;0 368" keyTimes="0;.80;1" dur="15s" repeatCount="indefinite"/>
     </g>
   </g>
-  <rect x="58" y="166" width="378" height="384" rx="9" fill="none" stroke="#b9c9de"/>
+  <rect x="58" y="166" width="378" height="384" rx="9" fill="none" stroke="#c7c7c7"/>
   <path d="M68 192v-16h16m326 0h16v16M68 524v16h16m326 0h16v-16"
-        fill="none" stroke="#245973" stroke-opacity=".68" aria-hidden="true"/>
+        fill="none" stroke="#3b3b3b" stroke-opacity=".68" aria-hidden="true"/>
 
-  <text x="516" y="167" fill="#485876" class="panel-label">SYSTEM.INFO</text>
-  <g class="intro">
-    <animate attributeName="opacity" values=".82;.82;1" keyTimes="0;.47;1" dur="1.35s" fill="freeze"/>
-    <text x="509" y="289" class="title" fill="#18233e">GitHub</text>
-  </g>
-  <g class="intro">
-    <animate attributeName="opacity" values=".82;.82;1" keyTimes="0;.60;1" dur="1.60s" fill="freeze"/>
-    <text x="509" y="405" class="title" fill="url(#headline)">profile</text>
-  </g>
-  <path d="M516 465h574" stroke="#b9c9de"/>
-  <g class="intro">
-    <animate attributeName="opacity" values=".76;.76;1" keyTimes="0;.70;1" dur="1.8s" fill="freeze"/>
-    <text x="516" y="516" font-size="23" fill="#485876"><tspan fill="#245973">~ $</tspan> cat README.md</text>
+  <g id="system-info">
+    <text x="516" y="139" fill="#494949" class="panel-label">SYSTEM.INFO</text>
+    <text x="1090" y="139" text-anchor="end" fill="#494949" font-size="16"><tspan fill="#3b3b3b">~$</tspan> ./profile</text>
+
+    <g class="intro">
+      <animate attributeName="opacity" values=".76;.76;1" keyTimes="0;.32;1" dur="1.25s" fill="freeze"/>
+      <text x="513" y="197" font-size="58" font-weight="700" letter-spacing="-2.4" fill="#242424">Jan Weis</text>
+      <text x="516" y="238" font-size="26" font-weight="700" fill="url(#headline)">Software Engineer</text>
+      <text x="1090" y="236" text-anchor="end" fill="#494949" font-size="17">Gdańsk, Poland</text>
+    </g>
+    <path d="M516 253h574" stroke="#c7c7c7"/>
+
+    <g class="intro">
+      <animate attributeName="opacity" values=".8;.8;1" keyTimes="0;.44;1" dur="1.42s" fill="freeze"/>
+      <text x="516" y="276" fill="#3b3b3b" class="panel-label">STACK</text>
+      <g fill="#494949" font-size="15.5">
+        <text x="516" y="300">Programming</text>
+        <text x="516" y="321">Backend</text>
+        <text x="516" y="342">Data &amp; analysis</text>
+        <text x="516" y="363">Frontend</text>
+        <text x="516" y="384">Tools &amp; testing</text>
+        <text x="516" y="405">Cloud</text>
+        <text x="516" y="426">AI coding tools</text>
+      </g>
+      <g fill="#242424" font-size="17.5">
+        <text x="677" y="300">Python · C++</text>
+        <text x="677" y="321">FastAPI · REST APIs · SOAP APIs</text>
+        <text x="677" y="342">SQL · PostgreSQL · pandas · Jupyter</text>
+        <text x="677" y="363">TypeScript · React · Angular</text>
+        <text x="677" y="384">Git · Docker · pytest</text>
+        <text x="677" y="405">Azure Functions · Azure Table Storage</text>
+        <text x="677" y="426">Codex CLI · Claude Code</text>
+      </g>
+    </g>
+    <path d="M516 441h574" stroke="#c7c7c7"/>
+
+    <g class="intro">
+      <animate attributeName="opacity" values=".8;.8;1" keyTimes="0;.60;1" dur="1.65s" fill="freeze"/>
+      <text x="516" y="463" fill="#3b3b3b" class="panel-label">CONTACT</text>
+      <text x="516" y="485" fill="#242424" font-size="17">linkedin.com/in/jan-weis01</text>
+      <text x="1090" y="485" text-anchor="end" fill="#242424" font-size="17">janfranciszekweis@gmail.com</text>
+      <path d="M516 502h574" stroke="#c7c7c7"/>
+      <text x="516" y="523" fill="#3b3b3b" class="panel-label">LANGUAGES</text>
+      <text x="677" y="523" fill="#242424" font-size="17.5">English (C1) · Polish (native)</text>
+      <text x="516" y="545" fill="#3b3b3b" class="panel-label">HOBBIES</text>
+      <text x="677" y="545" fill="#242424" font-size="17.5">Guitar · Chess</text>
+    </g>
   </g>
 </svg>

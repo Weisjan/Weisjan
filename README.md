@@ -1,8 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="GitHub profile banner with a blue-and-red ASCII bust in a terminal window">
+  <img src="./dark.svg" alt="Jan Weis, Software Engineer in Gdańsk, Poland. Python, backend, data analysis, frontend, cloud, testing and AI coding. LinkedIn: linkedin.com/in/jan-weis01. Email: janfranciszekweis@gmail.com.">
 </picture>
+
+[LinkedIn](https://www.linkedin.com/in/jan-weis01/) · [E-mail](mailto:janfranciszekweis@gmail.com)
 
 ## Hi there 👋
 
